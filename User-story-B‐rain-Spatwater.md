@@ -1,6 +1,6 @@
 
  
-#User story
+# User story
 
 De gebruiker komt naar deze pagina op het moment dat er interesse is, dit kan een klant of potentiële investeerder zijn. Op deze pagina wordt de interesse in b-RAIN groter en wordt het duidelijk dat ze de oplossing voor het probleem bieden, en hoe je contact kan zoeken.
 
