@@ -12,4 +12,9 @@ Als eindgebruiker ben ik geinteresseeerd in artikel dat ik heb gezien op de webs
 Ik heb eerst zelf een proef-test uitgevoerd met mijn micro-interaction. Hieruit bleek dat op een groot scherm de info makkelijk in en uitgeklapt kan worden door op de informatieknop te drukken. Maar op mobiel formaat verdwijnt de informatie buiten beeld, waardoor ik genoodzaakt was de pagina te verversen.
 
 ### Test met gebruikers
+Ik heb mijn micro-interaction ook getest met een tweedejaars student. De resultaten van deze test zijn als volgt:
+* In plaats van een "i" voor informatie veranderen naar "meer informatie"
+* cursor veranderen naar pointer
+* Titels veranderen
+* een kruisje plaatsen voor het inklappen van de content
 
